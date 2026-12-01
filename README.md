@@ -60,11 +60,11 @@ interface with hand-drawn tranquil nature scenes.
 | State | Coroutines, `StateFlow`, ViewModel |
 | Persistence | Room (KSP) |
 | Reminders | `AlarmManager` + `BroadcastReceiver` + notifications |
-| Build | Gradle 9.9, AGP 9.5, KSP |
+| Build | Gradle 9.9.1, AGP 9.5.3, KSP |
 
 ## Requirements
 
-- Android Studio with support for AGP 9.5 (or newer)
+- Android Studio with support for AGP 9.5.3 (or newer)
 - JDK 25 (Android Studio's bundled JDK works)
 - Android SDK 37
 - A device or emulator running **Android 16 (API 36) or newer**
