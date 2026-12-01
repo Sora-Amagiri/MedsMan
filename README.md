@@ -103,8 +103,9 @@ medication with its dosage, reminder times, stock, and refill threshold.
   back to inexact alarms when exact alarms are not allowed
 - **RECEIVE_BOOT_COMPLETED** — re-schedules reminders after reboot, app updates, and
   clock or time-zone changes
-- **VIBRATE / WAKE_LOCK / INTERNET** — declared by the template; reminders use
-  vibration and wake locks
+- **VIBRATE** — reminder notification vibration
+
+MedsMan does not request network, location, camera, or wake-lock permissions.
 
 ## Languages
 
